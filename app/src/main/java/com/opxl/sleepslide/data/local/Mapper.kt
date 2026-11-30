@@ -34,6 +34,9 @@ object PrefKeys {
     val HAS_REQUESTED_NOTIFICATION_PERM = booleanPreferencesKey("has_requested_notification_perm")
     val HAS_SEEN_HEADPHONES_HINT    = booleanPreferencesKey("has_seen_headphones_hint")
 
+    /** Raw payload of a mix from a share link, waiting to be shown (see SharedMixInboxImpl). */
+    val PENDING_SHARED_MIX          = stringPreferencesKey("pending_shared_mix")
+
     /** One boolean per screen — true once that screen's first-visit coach marks were dismissed. */
     fun coachMarkSeen(screen: String) = booleanPreferencesKey("has_seen_coach_mark_$screen")
 }
